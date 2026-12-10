@@ -1,0 +1,27 @@
+#app {
+  display: grid;
+  grid-template-columns: 51.25% 48.75%; /* 820px 780px */
+
+  height: 100vh;
+  overflow: hidden;
+}
+
+main {
+  overflow: auto; /*adiciona a barra de rolagem apenas no main*/
+  padding: 4rem;
+
+  & .main-container {
+    max-width: 33rem;
+    margin-left: auto;
+  }
+}
+
+aside {
+  background-color: var(--surface-secondary);
+  padding: 4rem;
+
+  & .aside-container {
+    max-width: 31rem;
+    margin-left: auto;
+  }
+}
