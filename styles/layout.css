@@ -1,12 +1,13 @@
 #app {
   display: grid;
-  grid-template-columns: 51.25% 48.75%; /* 820px 780px */
+  grid-template-columns: minmax(0, 51.25fr) minmax(0, 48.75fr);
 
   height: 100vh;
   overflow: hidden;
 }
 
 main {
+  min-width: 0;
   overflow: auto; /*adiciona a barra de rolagem apenas no main*/
   padding: 4rem;
 
@@ -31,6 +32,7 @@ main {
 aside {
   background-color: var(--surface-secondary);
   padding: 4rem;
+  min-width: 0;
 
   & .aside-container {
     max-width: 31rem;
@@ -44,6 +46,72 @@ aside {
     margin-bottom: 0.5rem;
     & span {
       color: var(--text-highlight);
+    }
+  }
+}
+
+@media (max-width: 70rem) {
+  #app {
+    grid-template-columns: minmax(0, 1fr);
+    height: auto;
+    min-height: 100vh;
+    overflow: visible;
+  }
+
+  main {
+    overflow: visible;
+    padding: 3rem;
+
+    & .main-container {
+      max-width: 44rem;
+      margin: 0 auto;
+    }
+  }
+
+  aside {
+    padding: 3rem;
+
+    & .aside-container {
+      max-width: 44rem;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(12rem, 0.85fr);
+      align-items: center;
+      gap: 2rem;
+
+      & > img {
+        margin-top: 0;
+      }
+    }
+
+    & h2 {
+      font-size: 2rem;
+    }
+  }
+
+  body {
+    overflow: auto;
+  }
+}
+
+@media (max-width: 40rem) {
+  main {
+    padding: 2rem 1.5rem;
+  }
+
+  aside {
+    padding: 2rem 1.5rem;
+
+    & .aside-container {
+      display: block;
+
+      & > img {
+        display: none;
+      }
+    }
+
+    & h2 {
+      font-size: 1.75rem;
     }
   }
 }

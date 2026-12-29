@@ -1,5 +1,5 @@
 .dropzone {
-  border: 1px var(--stroke-default) dashed;
+  border: 0.0625rem var(--stroke-default) dashed;
   border-radius: 0.25rem;
 
   display: grid;
@@ -28,7 +28,7 @@
   }
 
   &:hover, &:has(input:focus) {
-    border-width: 2px;
+    border-width: 0.125rem;
     border-color: var(--stroke-highlight);
     background-color: var(--surface-secondary);
 

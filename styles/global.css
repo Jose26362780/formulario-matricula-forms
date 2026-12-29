@@ -11,7 +11,7 @@
   --text-sm: 400 0.875rem/1.4rem var(--font-family);
 
 
-  --text-primary #292524;
+  --text-primary: #292524;
   --text-secondary: #57534e;
   --text-tertiary: #8f8881;
   --text-highlight: #e43a12;
